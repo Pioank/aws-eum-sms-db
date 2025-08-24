@@ -1,5 +1,7 @@
 # Amazon Pinpoint SMS events' DB
 
+[Original project at AWS Samples](https://github.com/aws-samples/communication-developer-services-reference-architectures/tree/master/cloudformation/Pinpoint_SMS_Event_DB)
+
 ## Description
 
 This solution is relevant for anyone planning to use or using [Amazon Pinpoint's SMS and Voice v2 API](https://docs.aws.amazon.com/pinpoint/latest/apireference_smsvoicev2/Welcome.html) to send SMS. It enables you to store SMS events in Amazon S3 and perform SQL queries using Amazon Athena.
